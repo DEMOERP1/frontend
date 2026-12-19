@@ -2,9 +2,9 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Koket Bakery ERP',
-    short_name: 'Koket ERP',
-    description: 'Koket Bakery Operations and Inventory Management System',
+    name: 'Yam Bakery ERP',
+    short_name: 'Yam ERP',
+    description: 'Yam Bakery Operations and Inventory Management System',
     start_url: '/',
     id: '/',
     display: 'standalone',

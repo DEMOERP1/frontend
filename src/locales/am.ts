@@ -2491,7 +2491,7 @@ export const am: TranslationDictionary = {
   },
   pwa: {
     installApp: "መተግበሪያውን ጫን",
-    installDesc: "Koket ERPን በስልክዎ ላይ በቀጥታ በመጫን ፈጣን እና ምቹ አገልግሎት ያግኙ።",
+    installDesc: "Yam ERPን በስልክዎ ላይ በቀጥታ በመጫን ፈጣን እና ምቹ አገልግሎት ያግኙ።",
     installBtn: "ጫን",
     laterBtn: "ይቆየኝ",
     iosTitle: "በ iPhone / iPad ላይ ለመጫን",

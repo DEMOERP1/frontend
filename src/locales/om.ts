@@ -2491,7 +2491,7 @@ export const om: TranslationDictionary = {
   },
   pwa: {
     installApp: "Appii Fe'i",
-    installDesc: "Koket ERP bilbila keessan irratti fe'uun tajaajila saffisaa fi salphaa argadhaa.",
+    installDesc: "Yam ERP bilbila keessan irratti fe'uun tajaajila saffisaa fi salphaa argadhaa.",
     installBtn: "Fe'i",
     laterBtn: "Booda",
     iosTitle: "iPhone / iPad irratti fe'uuf",

@@ -2489,7 +2489,7 @@ export const en = {
   },
   pwa: {
     installApp: "Install App",
-    installDesc: "Install Koket ERP on your home screen for quick access and full-screen experience.",
+    installDesc: "Install Yam ERP on your home screen for quick access and full-screen experience.",
     installBtn: "Install",
     laterBtn: "Later",
     iosTitle: "Install on iPhone / iPad",

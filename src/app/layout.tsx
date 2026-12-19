@@ -20,13 +20,13 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Koket Bakery ERP",
-  description: "Koket Bakery Operations and Inventory Management System",
+  title: "Yam Bakery ERP",
+  description: "Yam Bakery Operations and Inventory Management System",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "Koket ERP",
+    title: "Yam ERP",
   },
   icons: {
     icon: "/icons/icon-192.png",
